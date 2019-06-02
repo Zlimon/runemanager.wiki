@@ -12,3 +12,6 @@ These applications must be set up properly:
 You will also need to install and setup the following:
 * **Composer**: [https://getcomposer.org](https://getcomposer.org)
 * **Git**: [https://git-scm.com/downloads](https://git-scm.com/downloads)
+
+## Getting started
+[Installing RuneManager (Linux) (MySQL) (Nginx)](https://github.com/Zlimon/RuneManager-OSRS/wiki/Installing-RuneManager-(Linux)-(MySQL)-(Nginx))
