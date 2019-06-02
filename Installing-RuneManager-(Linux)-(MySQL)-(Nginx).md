@@ -1,4 +1,3 @@
-## How to install RuneManager (Linux) (MySQL) (Nginx)
 ### Step 0: Setting up and configuring the database
 Log into the database root administrative account.
 ```sh
