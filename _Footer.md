@@ -1,0 +1,1 @@
+If you want to contribute to RuneManager or have any questions, please contact Simon via email: simon.k.lonnestad@gmail.com
