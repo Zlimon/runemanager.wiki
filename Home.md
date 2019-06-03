@@ -15,3 +15,8 @@ You will also need to install and setup the following:
 
 ## Getting started
 [Installing RuneManager (Linux) (MySQL) (Nginx)](https://github.com/Zlimon/RuneManager-OSRS/wiki/Installing-RuneManager-(Linux)-(MySQL)-(Nginx))
+
+[Quick installation](https://github.com/Zlimon/RuneManager-OSRS/wiki/Quickstart)
+
+## Contributing
+If you want to contribute to RuneManager, please click [here](https://github.com/Zlimon/RuneManager-OSRS/wiki/Contributing) if you are interested!
