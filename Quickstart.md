@@ -28,7 +28,12 @@ php artisan storage:link
 ```sh
 php artisan migrate:fresh
 ```
-7. Change the group ownership of the storage and bootstrap/cache directories to www-data, and then recursively grant all permissions, including write and execute, to the group.
+7. Create a crontab job schedule so the hiscores on the website are regularly updated.
+```sh
+crontab -e
+* * * * * php /var/www/runemanager/artisan schedule:run
+```
+8. Change the group ownership of the storage and bootstrap/cache directories to www-data, and then recursively grant all permissions, including write and execute, to the group.
 ```sh
 sudo chgrp -R www-data storage bootstrap/cache
 sudo chmod -R ug+rwx storage bootstrap/cache
