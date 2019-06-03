@@ -51,7 +51,7 @@ When contributing code, submit a Pull Request. If unfamiliar with that, please r
 
 **Code conventions**
 
-There are some conventions to ensure consistency when creating code for RuneManager:
+There are some conventions to follow to ensure consistency when creating code for RuneManager:
 * Use tabs with four indents
 * Brace placement is always on the same line
 * Comments are placed on a seperate line
