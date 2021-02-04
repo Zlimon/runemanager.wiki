@@ -6,7 +6,7 @@ A few prerequisites are necassery, but the instructions below will guide you thr
 ## Prerequisites
 These applications must be set up properly:
 * **Nginx** or **Apache**
-* **PHP** version ≥ **7.1.3**
+* **PHP** version ≥ **7.3.26**
 * Any relational DBMS supported by Laravel (**MySQL**, **PostgreSQL**, **SQLite** or **SQL Server**)
 
 You will also need to install and setup the following:
